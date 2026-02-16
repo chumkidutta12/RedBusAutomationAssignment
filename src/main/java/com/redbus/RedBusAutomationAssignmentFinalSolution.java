@@ -94,7 +94,7 @@ public class RedBusAutomationAssignmentFinalSolution {
 
 		By searchCategoryLocator = By.xpath("//div[contains(@class,\"searchCategory\")]");
 		// List<WebElement> searchList=
-		// wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(searchCategoryLocator));
+		//   wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(searchCategoryLocator));
 		List<WebElement> searchList = wait
 				.until(ExpectedConditions.numberOfElementsToBeMoreThan(searchCategoryLocator, 2));
 
